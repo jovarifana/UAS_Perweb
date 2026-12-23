@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layanan Laboratorium Komputer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wadah">
+      <h1>Layanan Laboratorium Komputer</h1>
+      <p>Temukan jadwal praktikum dan bantuan laboratorium.</p>
+    </div>
+  </header>
+
+  <main class="wadah">
+    <section aria-labelledby="h-layanan">
+      <h2 id="h-layanan">Layanan</h2>
+      <label for="cari">Cari layanan</label>
+      <input type="search" id="cari" placeholder="Contoh: ruang">
+      <div class="filter" role="group" aria-label="Filter kategori">
+        <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button type="button" data-filter="akademik" aria-pressed="false">Akademik</button>
+        <button type="button" data-filter="fasilitas" aria-pressed="false">Fasilitas</button>
+        <button type="button" data-filter="dukungan" aria-pressed="false">Dukungan</button>
+      </div>
+      <div class="kartu-grid">
+        <article class="item" data-kategori="akademik">
+          <h3>Jadwal praktikum</h3><span>Akademik</span>
+          <p>Lihat informasi sesi praktikum yang tersedia.</p>
+        </article>
+        <article class="item" data-kategori="fasilitas">
+          <h3>Peminjaman ruang</h3><span>Fasilitas</span>
+          <p>Pelajari layanan permintaan penggunaan laboratorium.</p>
+        </article>
+        <article class="item" data-kategori="dukungan">
+          <h3>Bantuan perangkat lunak</h3><span>Dukungan</span>
+          <p>Cari bantuan penggunaan perangkat lunak praktikum.</p>
+        </article>
+      </div>
+      <p id="kosong" role="status" hidden>Tidak ada layanan yang cocok. Ubah kata kunci atau pilih Semua.</p>
+    </section>
+
+    <section aria-labelledby="h-jadwal">
+      <h2 id="h-jadwal">Jadwal layanan</h2>
+      <table>
+        <thead><tr><th>Layanan</th><th>Hari</th><th>Waktu</th></tr></thead>
+        <tbody>
+          <tr class="item" data-kategori="akademik"><td>Konsultasi HTML dan CSS</td><td>Senin</td><td>13.00–15.00</td></tr>
+          <tr class="item" data-kategori="fasilitas"><td>Peminjaman ruang</td><td>Selasa–Kamis</td><td>09.00–15.00</td></tr>
+          <tr class="item" data-kategori="dukungan"><td>Bantuan perangkat lunak</td><td>Jumat</td><td>09.00–12.00</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="h-form">
+      <h2 id="h-form">Formulir minat</h2>
+      <form id="form" novalidate>
+        <label for="nama">Nama</label>
+        <input id="nama" name="nama" autocomplete="name" required>
+        <small id="e-nama"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <small id="e-email"></small>
+
+        <label for="topik">Topik</label>
+        <select id="topik" name="topik" required>
+          <option value="">Pilih topik</option>
+          <option>Konsultasi</option>
+          <option>Peminjaman ruang</option>
+          <option>Bantuan perangkat lunak</option>
+        </select>
+        <small id="e-topik"></small>
+
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="4" required></textarea>
+        <small id="e-pesan"></small>
+
+        <button type="submit">Kirim permintaan</button>
+        <p id="sukses" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wadah">Seluruh data merupakan data simulasi praktikum.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #222;
+}
+
+header {
+  background: #1f4d45;
+  color: white;
+  padding: 24px 0;
+}
+
+.wadah {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+h2 {
+  color: #1f4d45;
+  margin-top: 32px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid #1f4d45;
+  background: white;
+  color: #1f4d45;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"],
+button[type="submit"] {
+  background: #1f4d45;
+  color: white;
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.kartu-grid {
+  display: grid;
+  gap: 16px;
+}
+
+article {
+  background: #eef3f1;
+  padding: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+form button {
+  margin-top: 12px;
+}
+
+small {
+  display: block;
+  color: #a61b1b;
+}
+
+footer {
+  margin-top: 32px;
+  margin-bottom: 32px;
+}
+
+[hidden] {
+  display: none;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  .kartu-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Desktop */
+@media (min-width: 960px) {
+  .kartu-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
